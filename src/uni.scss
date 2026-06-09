@@ -1,0 +1,74 @@
+// 主题色
+$primary: #4f6ef7;
+$primary-dark: #3b5bdb;
+$success: #12b886;
+$warning: #f59f00;
+$danger: #fa5252;
+
+// 页面渐变背景（与参考图一致：上红橙、下青蓝、长过渡、无中间暗带）
+$page-gradient-top: #ff3b30;
+$page-gradient-top-mid: #ff4500;
+$page-gradient-bottom-deep: #008b8b;
+$page-gradient-bottom: #00bfff;
+$page-gradient-angle: 170deg;
+$page-gradient: linear-gradient(
+  $page-gradient-angle,
+  $page-gradient-top 0%,
+  $page-gradient-top-mid 45%,
+  $page-gradient-bottom 100%
+);
+
+// 底部原生 Tab（浅色半透明质感，pages.json 中配置）
+$tabbar-bg: #f5f7fa;
+$tabbar-color: #5c6b73;
+$tabbar-selected: #00838f;
+
+// 表面与文字（渐变背景上的浅色玻璃卡片 + 白字）
+$bg-page: #f4f6fb;
+$bg-card: rgba(255, 255, 255, 0.2);
+$bg-card-border: rgba(255, 255, 255, 0.35);
+$text-primary: #ffffff;
+$text-secondary: rgba(255, 255, 255, 0.92);
+$text-muted: rgba(255, 255, 255, 0.78);
+$border: #dee2e6;
+
+// 圆角与阴影
+$radius-md: 16rpx;
+$radius-lg: 24rpx;
+$shadow-card: 0 8rpx 32rpx rgba(26, 29, 38, 0.08);
+
+// 字号（略放大，避免紧凑感）
+$font-xs: 26rpx;
+$font-sm: 28rpx;
+$font-base: 30rpx;
+$font-md: 32rpx;
+$font-lg: 36rpx;
+$font-xl: 40rpx;
+$font-title: 44rpx;
+$line-height-tight: 1.35;
+$line-height-base: 1.55;
+$line-height-loose: 1.7;
+
+// 间距
+$space-xs: 12rpx;
+$space-sm: 20rpx;
+$space-md: 28rpx;
+$space-lg: 36rpx;
+$space-xl: 48rpx;
+
+// 自定义底部导航占位（与 GlassTabBar 一致）
+$tab-bar-height: calc(120rpx + env(safe-area-inset-bottom));
+$tab-bar-height-h5: calc(60px + env(safe-area-inset-bottom));
+
+// 布局
+$container-padding-x: 40rpx;
+$container-padding-y: 32rpx;
+$card-padding: 36rpx;
+$card-gap: 28rpx;
+
+// 表单与按钮
+$input-height: 96rpx;
+$input-font-size: $font-base;
+$btn-height: 96rpx;
+$btn-height-sm: 72rpx;
+$btn-font-size: $font-md;

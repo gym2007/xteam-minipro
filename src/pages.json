@@ -1,0 +1,76 @@
+{
+  "pages": [
+    {
+      "path": "pages/login/index",
+      "style": { "navigationBarTitleText": "登录", "navigationStyle": "custom" }
+    },
+    {
+      "path": "pages/register/index",
+      "style": { "navigationBarTitleText": "注册" }
+    },
+    {
+      "path": "pages/dashboard/index",
+      "style": { "navigationBarTitleText": "仪表盘" }
+    },
+    {
+      "path": "pages/square/index",
+      "style": { "navigationBarTitleText": "招募广场" }
+    },
+    {
+      "path": "pages/task-center/index",
+      "style": { "navigationBarTitleText": "任务" }
+    },
+    {
+      "path": "pages/my-teams/index",
+      "style": { "navigationBarTitleText": "我的团队" }
+    },
+    {
+      "path": "pages/profile/index",
+      "style": { "navigationBarTitleText": "个人中心" }
+    },
+    {
+      "path": "pages/create-team/index",
+      "style": { "navigationBarTitleText": "创建团队" }
+    },
+    {
+      "path": "pages/management/index",
+      "style": { "navigationBarTitleText": "团队管理" }
+    },
+    {
+      "path": "pages/tasks/index",
+      "style": { "navigationBarTitleText": "任务管理" }
+    },
+    {
+      "path": "pages/create-task/index",
+      "style": { "navigationBarTitleText": "创建任务" }
+    },
+    {
+      "path": "pages/report/index",
+      "style": { "navigationBarTitleText": "进度上报" }
+    },
+    {
+      "path": "pages/collaboration/index",
+      "style": { "navigationBarTitleText": "集结室" }
+    },
+    {
+      "path": "pages/notifications/index",
+      "style": { "navigationBarTitleText": "消息通知" }
+    }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "X-team",
+    "navigationBarBackgroundColor": "#ffffff",
+    "backgroundColor": "#008b8b",
+    "backgroundColorTop": "#008b8b",
+    "backgroundColorBottom": "#00bfff"
+  },
+  "easycom": {
+    "autoscan": true,
+    "custom": {
+      "^GlassTabBar$": "@/components/GlassTabBar.vue",
+      "^glass-tab-bar$": "@/components/GlassTabBar.vue",
+      "^page-background$": "@/components/PageBackground.vue"
+    }
+  }
+}
